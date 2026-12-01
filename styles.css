@@ -1,6 +1,6 @@
 :root{
   --ink:#0b1f3a; --ink-2:#1e3354; --muted:#52627a; --line:#e3e8ef; --bg:#ffffff; --bg-soft:#f5f8fb;
-  --brand:#0a8f6a; --brand-dark:#07704f; --brand-soft:#e6f5ef; --warn:#b45309; --warn-soft:#fef3e2;
+  --brand:#067a56; --brand-dark:#055c41; --brand-soft:#e6f5ef; --warn:#b45309; --warn-soft:#fef3e2;
   --bad:#b42318; --bad-soft:#fdecea; --radius:14px; --shadow:0 1px 2px rgba(11,31,58,.06),0 8px 24px rgba(11,31,58,.08);
   --max:1120px;
   --font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;
@@ -155,7 +155,7 @@ form.card{padding:30px}
 label{display:block;font-weight:600;font-size:.93rem;margin-bottom:6px}
 label .opt{font-weight:400;color:var(--muted)}
 input,textarea,select{width:100%;font:inherit;font-size:1rem;padding:12px 14px;border:1px solid #cfd8e3;border-radius:10px;background:#fff;color:var(--ink)}
-input:focus,textarea:focus,select:focus{outline:3px solid rgba(10,143,106,.22);border-color:var(--brand)}
+input:focus,textarea:focus,select:focus{outline:3px solid rgba(6,122,86,.22);border-color:var(--brand)}
 textarea{min-height:120px;resize:vertical}
 .hidden{position:absolute!important;left:-10000px!important;width:1px;height:1px;overflow:hidden}
 .contact-points{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:14px}
